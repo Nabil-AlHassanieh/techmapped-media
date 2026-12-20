@@ -1,2 +1,1 @@
-# techmapped-media
-Tech Mapped Shorts media for scheduling
+Tech Mapped Shorts files for scheduling.
